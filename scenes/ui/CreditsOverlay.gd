@@ -4,7 +4,7 @@ signal credits_finished
 
 const BUBBLE_TEXTURE := preload("res://assets/generated/ui_bubble.png")
 
-@export var scroll_speed: float = 95.0
+@export var scroll_speed: float = 80.0
 
 @onready var scroll_box: VBoxContainer = $ClipArea/ScrollBox
 @onready var skip_hint: Label = $SkipHint
@@ -24,12 +24,9 @@ func _ready() -> void:
 
 func start_credits() -> void:
 	visible = true
-	modulate.a = 0.0
-	var fade_in := create_tween()
-	fade_in.tween_property(self, "modulate:a", 1.0, 0.35)
+	modulate.a = 1.0
 
 	if scroll_box:
-		scroll_box.position.y = 1080.0
 		await get_tree().process_frame
 		var content_h: float = maxf(scroll_box.size.y, 1100.0)
 		_end_y = -content_h - 60.0

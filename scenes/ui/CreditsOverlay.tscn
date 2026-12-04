@@ -1,9 +1,9 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://di8p5giohic3w"]
 
-[ext_resource type="Script" path="res://scenes/ui/CreditsOverlay.gd" id="1_credits"]
-[ext_resource type="Theme" path="res://ui/theme/FishCoTheme.tres" id="2_theme"]
+[ext_resource type="Script" uid="uid://bnb1yjll50st2" path="res://scenes/ui/CreditsOverlay.gd" id="1_credits"]
+[ext_resource type="Theme" uid="uid://316nsy7uqpiy" path="res://ui/theme/FishCoTheme.tres" id="2_theme"]
 
-[node name="CreditsOverlay" type="Control"]
+[node name="CreditsOverlay" type="Control" unique_id=315444460]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -13,7 +13,7 @@ grow_vertical = 2
 theme = ExtResource("2_theme")
 script = ExtResource("1_credits")
 
-[node name="Backdrop" type="ColorRect" parent="."]
+[node name="Backdrop" type="ColorRect" parent="." unique_id=2070766165]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -22,7 +22,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.02, 0.08, 0.16, 0.94)
 
-[node name="BubblesLayer" type="Control" parent="."]
+[node name="BubblesLayer" type="Control" parent="." unique_id=1382670717]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -31,116 +31,120 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="ClipArea" type="Control" parent="."]
+[node name="ClipArea" type="Control" parent="." unique_id=1569574998]
 clip_contents = true
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 3.0
+offset_right = 8.0
+offset_bottom = 3.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="ScrollBox" type="VBoxContainer" parent="ClipArea"]
+[node name="ScrollBox" type="VBoxContainer" parent="ClipArea" unique_id=525696758]
 custom_minimum_size = Vector2(1100, 0)
 layout_mode = 0
-offset_left = 410.0
-offset_top = 1080.0
-offset_right = 1510.0
-offset_bottom = 2250.0
+offset_left = 388.0
+offset_top = 1055.0
+offset_right = 1488.0
+offset_bottom = 2225.0
 theme_override_constants/separation = 26
 alignment = 1
 
-[node name="GameTitle" type="Label" parent="ClipArea/ScrollBox"]
+[node name="GameTitle" type="Label" parent="ClipArea/ScrollBox" unique_id=1082692676]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.352941, 0.85098, 0.941176, 1)
 theme_override_font_sizes/font_size = 76
 text = "FISH CO."
 horizontal_alignment = 1
 
-[node name="GameSubtitle" type="Label" parent="ClipArea/ScrollBox"]
+[node name="GameSubtitle" type="Label" parent="ClipArea/ScrollBox" unique_id=887296946]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
 theme_override_font_sizes/font_size = 32
 text = "THE ADOPTION FRENZY"
 horizontal_alignment = 1
 
-[node name="Spacer1" type="Control" parent="ClipArea/ScrollBox"]
+[node name="Spacer1" type="Control" parent="ClipArea/ScrollBox" unique_id=1424480866]
 custom_minimum_size = Vector2(0, 48)
 layout_mode = 2
 
-[node name="CreatedHeader" type="Label" parent="ClipArea/ScrollBox"]
+[node name="CreatedHeader" type="Label" parent="ClipArea/ScrollBox" unique_id=37436871]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.352941, 0.85098, 0.941176, 1)
 theme_override_font_sizes/font_size = 28
 text = "CREATED BY"
 horizontal_alignment = 1
 
-[node name="TeamName" type="Label" parent="ClipArea/ScrollBox"]
+[node name="TeamName" type="Label" parent="ClipArea/ScrollBox" unique_id=1707265483]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 54
 text = "3G1K"
 horizontal_alignment = 1
 
-[node name="TeamExpanded" type="Label" parent="ClipArea/ScrollBox"]
+[node name="TeamExpanded" type="Label" parent="ClipArea/ScrollBox" unique_id=2020680933]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
 theme_override_font_sizes/font_size = 34
 text = "3 Guys and 1 Keyboard"
 horizontal_alignment = 1
 
-[node name="Spacer2" type="Control" parent="ClipArea/ScrollBox"]
+[node name="Spacer2" type="Control" parent="ClipArea/ScrollBox" unique_id=1115472083]
 custom_minimum_size = Vector2(0, 44)
 layout_mode = 2
 
-[node name="ArtHeader" type="Label" parent="ClipArea/ScrollBox"]
+[node name="ArtHeader" type="Label" parent="ClipArea/ScrollBox" unique_id=12526298]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.352941, 0.85098, 0.941176, 1)
 theme_override_font_sizes/font_size = 28
 text = "DESIGN & BACKGROUNDS"
 horizontal_alignment = 1
 
-[node name="AiNote" type="Label" parent="ClipArea/ScrollBox"]
+[node name="AiNote" type="Label" parent="ClipArea/ScrollBox" unique_id=118809082]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.85, 0.94, 1, 1)
 theme_override_font_sizes/font_size = 26
-text = "A little side note: the design and backgrounds of the game are AI-generated, as none of the team are artists — we just had a vision we wanted to bring to life."
+text = "We regret to say but the design and backgrounds of the game are AI-generated, as none of the team are artists — we just wanted our vision to be brought out into life."
 horizontal_alignment = 1
 autowrap_mode = 3
 
-[node name="Spacer3" type="Control" parent="ClipArea/ScrollBox"]
+[node name="Spacer3" type="Control" parent="ClipArea/ScrollBox" unique_id=1607098569]
 custom_minimum_size = Vector2(0, 44)
 layout_mode = 2
 
-[node name="SpritesHeader" type="Label" parent="ClipArea/ScrollBox"]
+[node name="SpritesHeader" type="Label" parent="ClipArea/ScrollBox" unique_id=848691650]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.352941, 0.85098, 0.941176, 1)
 theme_override_font_sizes/font_size = 28
 text = "SPRITES & PIXEL ART"
 horizontal_alignment = 1
 
-[node name="SpritesNote" type="Label" parent="ClipArea/ScrollBox"]
+[node name="SpritesNote" type="Label" parent="ClipArea/ScrollBox" unique_id=1997952557]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.45, 0.96, 0.68, 1)
 theme_override_font_sizes/font_size = 26
 text = "The sprites ARE NOT AI-generated!
-All fish, sea creatures, and item sprites were created by talented artists from itch.io and other community sites."
+All fish, sea creatures, and item sprites were created by talented artists from community art sites like itch.io and ."
 horizontal_alignment = 1
 autowrap_mode = 3
 
-[node name="Spacer4" type="Control" parent="ClipArea/ScrollBox"]
+[node name="Spacer4" type="Control" parent="ClipArea/ScrollBox" unique_id=1213999205]
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 
-[node name="Thanks" type="Label" parent="ClipArea/ScrollBox"]
+[node name="Thanks" type="Label" parent="ClipArea/ScrollBox" unique_id=1421307118]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.819608, 0.4, 1)
 theme_override_font_sizes/font_size = 34
 text = "Thank you for playing Fish Co.!"
 horizontal_alignment = 1
 
-[node name="SkipHint" type="Label" parent="."]
+[node name="SkipHint" type="Label" parent="." unique_id=20408032]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
