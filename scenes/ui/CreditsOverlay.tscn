@@ -4,6 +4,7 @@
 [ext_resource type="Theme" uid="uid://316nsy7uqpiy" path="res://ui/theme/FishCoTheme.tres" id="2_theme"]
 
 [node name="CreditsOverlay" type="Control" unique_id=315444460]
+z_index = 200
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -53,7 +54,6 @@ offset_top = 1055.0
 offset_right = 1488.0
 offset_bottom = 2225.0
 theme_override_constants/separation = 26
-alignment = 1
 
 [node name="GameTitle" type="Label" parent="ClipArea/ScrollBox" unique_id=1082692676]
 layout_mode = 2
