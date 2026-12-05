@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/ui/SplashIntro.gd" id="1_splash"]
+[ext_resource type="Theme" path="res://ui/theme/FishCoTheme.tres" id="2_theme"]
+
+[node name="SplashIntro" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_splash")
+
+[node name="BlackBG" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MessageLabel" type="Label" parent="CenterContainer"]
+custom_minimum_size = Vector2(1300, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+text = "3G1K Team presents..."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3

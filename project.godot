@@ -13,7 +13,7 @@ config_version=5
 config/name="Fish-Co (4 player implement"
 config/description="Fast-paced aquatic party game with scalable UI, local play & multiplayer mechanics."
 config/version="0.1.0"
-run/main_scene="res://scenes/main_menu/MainMenu.tscn"
+run/main_scene="res://scenes/ui/SplashIntro.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 boot_splash/image="uid://elvqrxlj5bul"
 
