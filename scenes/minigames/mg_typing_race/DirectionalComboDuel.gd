@@ -312,12 +312,16 @@ func _play_punch_animation(attacker_id: int, target_id: int) -> void:
 		lunge.tween_property(attacker, "position", start_pos + Vector2(-signf(target.global_position.x - start_pos.x) * 28.0, 0.0), 0.06)
 		lunge.tween_property(attacker, "position", strike_pos, 0.10).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
 		lunge.tween_callback(func():
+			if has_node("/root/AudioManager"):
+				get_node("/root/AudioManager").play_hit_effect()
 			_spawn_punch_burst(target.global_position)
 			_play_hit_feedback(target_id, DAMAGE_PER_COMBO, "POW! -%d" % DAMAGE_PER_COMBO)
 			if health.get(target_id, 0) <= 0:
 				_eliminate_player(target_id))
 		lunge.tween_property(attacker, "position", start_pos, 0.18).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN_OUT)
 	else:
+		if has_node("/root/AudioManager"):
+			get_node("/root/AudioManager").play_hit_effect()
 		_play_hit_feedback(target_id, DAMAGE_PER_COMBO, "-%d" % DAMAGE_PER_COMBO)
 
 func _spawn_punch_burst(at_pos: Vector2) -> void:

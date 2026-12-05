@@ -335,6 +335,9 @@ func _on_pellet_collected(pellet: LaunchPellet, by_body: Node2D) -> void:
 	if not fish:
 		return
 
+	if has_node("/root/AudioManager"):
+		get_node("/root/AudioManager").play_collect_coins()
+
 	var pts = pellet.point_value
 	player_scores[fish.player_id] = player_scores.get(fish.player_id, 0) + pts
 

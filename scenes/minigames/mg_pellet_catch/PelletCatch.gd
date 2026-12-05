@@ -152,6 +152,8 @@ func _spawn_one(x: float, y: float) -> void:
 func _on_pellet_eaten(player_id: int, _pellet: FishPellet) -> void:
 	if not player_catches.has(player_id):
 		return
+	if has_node("/root/AudioManager"):
+		get_node("/root/AudioManager").play_collect_coins()
 	player_catches[player_id] += 1
 	player_slap_meter[player_id] = minf(SLAP_THRESHOLD, player_slap_meter[player_id] + 1.0)
 	_update_catch_ui()

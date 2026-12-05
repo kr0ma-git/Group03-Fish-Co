@@ -194,6 +194,8 @@ func _on_food_removed() -> void:
 func _on_food_eaten(body: Node2D, food: Area2D) -> void:
 	if not (body is FishPlayer) or not inflation.has(body.player_id):
 		return
+	if has_node("/root/AudioManager"):
+		get_node("/root/AudioManager").play_collect_coins()
 	var is_gold: bool = food.get_meta("is_golden", false)
 	var gain: float = GOLDEN_FOOD_INFLATION if is_gold else FOOD_INFLATION
 	inflation[body.player_id] = minf(MAX_INFLATION, inflation[body.player_id] + gain)

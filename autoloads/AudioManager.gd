@@ -20,6 +20,8 @@ const SFX_COUNTDOWN_BEEP: String = "res://assets/audio/sfx/countdown_beep.wav"
 const SFX_COUNTDOWN_GO: String = "res://assets/audio/sfx/countdown_go.wav"
 const SFX_VICTORY: String = "res://assets/audio/sfx/victory.wav"
 const SFX_DOOR_CHIME: String = "res://assets/audio/sfx/door_chime.wav"
+const SFX_COLLECT_COINS: String = "res://assets/audio/sfx/collect_coins.wav"
+const SFX_HIT_EFFECT: String = "res://assets/audio/sfx/hit_effect.wav"
 const SFX_LOADING: String = "res://bg music/loading effect.wav"
 const SFX_ADOPTION_VICTORY: String = "res://bg music/victory.wav"
 
@@ -132,7 +134,7 @@ func _preload_common_sounds() -> void:
 	for path in [
 		SFX_BUBBLE_POP, SFX_BUTTON_CLICK, SFX_SPLASH, SFX_SLAP,
 		SFX_COUNTDOWN_BEEP, SFX_COUNTDOWN_GO, SFX_VICTORY,
-		SFX_DOOR_CHIME, SFX_LOADING, SFX_ADOPTION_VICTORY
+		SFX_DOOR_CHIME, SFX_COLLECT_COINS, SFX_HIT_EFFECT, SFX_LOADING, SFX_ADOPTION_VICTORY
 	]:
 		if ResourceLoader.exists(path):
 			_stream_cache[path] = load(path)
@@ -286,6 +288,12 @@ func play_adoption_victory() -> void:
 
 func play_door_chime(volume_db: float = 1.0) -> void:
 	play_sfx(SFX_DOOR_CHIME, volume_db, 1.0, 0.02)
+
+func play_collect_coins(volume_db: float = 0.0) -> void:
+	play_sfx(SFX_COLLECT_COINS, volume_db, 1.0, 0.06)
+
+func play_hit_effect(volume_db: float = 0.0) -> void:
+	play_sfx(SFX_HIT_EFFECT, volume_db, 1.0, 0.08)
 
 func start_loading_sfx(volume_db: float = -2.0) -> void:
 	var stream := get_stream(SFX_LOADING)
