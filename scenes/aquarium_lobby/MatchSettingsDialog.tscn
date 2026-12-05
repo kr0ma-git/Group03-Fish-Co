@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dmcfgmodal123"]
 
-[ext_resource type="Script" path="res://scenes/aquarium_lobby/MatchSettingsDialog.gd" id="1_dialog"]
+[ext_resource type="Script" uid="uid://d3i0fpipkcx7i" path="res://scenes/aquarium_lobby/MatchSettingsDialog.gd" id="1_dialog"]
 
-[node name="MatchSettingsDialog" type="Control"]
+[node name="MatchSettingsDialog" type="Control" unique_id=1140079443]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +11,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_dialog")
 
-[node name="DimOverlay" type="ColorRect" parent="."]
+[node name="DimOverlay" type="ColorRect" parent="." unique_id=434761211]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -20,7 +20,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.65)
 
-[node name="Panel" type="PanelContainer" parent="."]
+[node name="Panel" type="PanelContainer" parent="." unique_id=1208357622]
 custom_minimum_size = Vector2(850, 780)
 layout_mode = 1
 anchors_preset = 8
@@ -35,51 +35,51 @@ offset_bottom = 390.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Margin" type="MarginContainer" parent="Panel"]
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=1472238626]
 layout_mode = 2
 theme_override_constants/margin_left = 40
 theme_override_constants/margin_top = 30
 theme_override_constants/margin_right = 40
 theme_override_constants/margin_bottom = 30
 
-[node name="VBox" type="VBoxContainer" parent="Panel/Margin"]
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin" unique_id=292640635]
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="Header" type="Label" parent="Panel/Margin/VBox"]
+[node name="Header" type="Label" parent="Panel/Margin/VBox" unique_id=106565859]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "⚙️ MATCH CONFIGURATIONS"
 horizontal_alignment = 1
 
-[node name="HSeparator1" type="HSeparator" parent="Panel/Margin/VBox"]
+[node name="HSeparator1" type="HSeparator" parent="Panel/Margin/VBox" unique_id=1956718142]
 layout_mode = 2
 
-[node name="Grid" type="GridContainer" parent="Panel/Margin/VBox"]
+[node name="Grid" type="GridContainer" parent="Panel/Margin/VBox" unique_id=1101907082]
 layout_mode = 2
 theme_override_constants/h_separation = 24
 theme_override_constants/v_separation = 16
 columns = 2
 
-[node name="BGLabel" type="Label" parent="Panel/Margin/VBox/Grid"]
+[node name="BGLabel" type="Label" parent="Panel/Margin/VBox/Grid" unique_id=2021407046]
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "Background Theme:"
 
-[node name="BGOption" type="OptionButton" parent="Panel/Margin/VBox/Grid"]
+[node name="BGOption" type="OptionButton" parent="Panel/Margin/VBox/Grid" unique_id=49922612]
 custom_minimum_size = Vector2(300, 45)
 layout_mode = 2
 
-[node name="TimeLabel" type="Label" parent="Panel/Margin/VBox/Grid"]
+[node name="TimeLabel" type="Label" parent="Panel/Margin/VBox/Grid" unique_id=1026364506]
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "Minigame Duration:"
 
-[node name="TimeBox" type="HBoxContainer" parent="Panel/Margin/VBox/Grid"]
+[node name="TimeBox" type="HBoxContainer" parent="Panel/Margin/VBox/Grid" unique_id=2130441180]
 layout_mode = 2
 theme_override_constants/separation = 16
 
-[node name="TimeSlider" type="HSlider" parent="Panel/Margin/VBox/Grid/TimeBox"]
+[node name="TimeSlider" type="HSlider" parent="Panel/Margin/VBox/Grid/TimeBox" unique_id=1825584151]
 custom_minimum_size = Vector2(200, 30)
 layout_mode = 2
 size_flags_vertical = 4
@@ -88,86 +88,86 @@ max_value = 60.0
 step = 5.0
 value = 30.0
 
-[node name="TimeValueLabel" type="Label" parent="Panel/Margin/VBox/Grid/TimeBox"]
+[node name="TimeValueLabel" type="Label" parent="Panel/Margin/VBox/Grid/TimeBox" unique_id=88136935]
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 text = "30 sec"
 
-[node name="BotCountLabel" type="Label" parent="Panel/Margin/VBox/Grid"]
+[node name="BotCountLabel" type="Label" parent="Panel/Margin/VBox/Grid" unique_id=1037490187]
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "Bot Count:"
 
-[node name="BotCountOption" type="OptionButton" parent="Panel/Margin/VBox/Grid"]
+[node name="BotCountOption" type="OptionButton" parent="Panel/Margin/VBox/Grid" unique_id=886898979]
 custom_minimum_size = Vector2(300, 45)
 layout_mode = 2
 
-[node name="BotDiffLabel" type="Label" parent="Panel/Margin/VBox/Grid"]
+[node name="BotDiffLabel" type="Label" parent="Panel/Margin/VBox/Grid" unique_id=736495399]
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "Bot Difficulty:"
 
-[node name="BotDiffOption" type="OptionButton" parent="Panel/Margin/VBox/Grid"]
+[node name="BotDiffOption" type="OptionButton" parent="Panel/Margin/VBox/Grid" unique_id=1267161022]
 custom_minimum_size = Vector2(300, 45)
 layout_mode = 2
 
-[node name="HSeparator2" type="HSeparator" parent="Panel/Margin/VBox"]
+[node name="HSeparator2" type="HSeparator" parent="Panel/Margin/VBox" unique_id=1444928253]
 layout_mode = 2
 
-[node name="MinigamesTitle" type="Label" parent="Panel/Margin/VBox"]
+[node name="MinigamesTitle" type="Label" parent="Panel/Margin/VBox" unique_id=237824256]
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "Enabled Minigames Playlist:"
 
-[node name="MinigameBox" type="VBoxContainer" parent="Panel/Margin/VBox"]
+[node name="MinigameBox" type="VBoxContainer" parent="Panel/Margin/VBox" unique_id=1277207675]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="CheckTyping" type="CheckBox" parent="Panel/Margin/VBox/MinigameBox"]
+[node name="CheckTyping" type="CheckBox" parent="Panel/Margin/VBox/MinigameBox" unique_id=1410302616]
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 button_pressed = true
 text = "Directional Combo Duel"
 
-[node name="CheckDebris" type="CheckBox" parent="Panel/Margin/VBox/MinigameBox"]
+[node name="CheckDebris" type="CheckBox" parent="Panel/Margin/VBox/MinigameBox" unique_id=2034315410]
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 button_pressed = true
 text = "Debris Dash"
 
-[node name="CheckPellet" type="CheckBox" parent="Panel/Margin/VBox/MinigameBox"]
+[node name="CheckPellet" type="CheckBox" parent="Panel/Margin/VBox/MinigameBox" unique_id=1611099058]
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 button_pressed = true
 text = "Fish Feed Frenzy (Pellet Catch)"
 
-[node name="CheckPuffer" type="CheckBox" parent="Panel/Margin/VBox/MinigameBox"]
+[node name="CheckPuffer" type="CheckBox" parent="Panel/Margin/VBox/MinigameBox" unique_id=339449812]
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 button_pressed = true
 text = "Puffer Panic"
 
-[node name="CheckPelletLaunch" type="CheckBox" parent="Panel/Margin/VBox/MinigameBox"]
+[node name="CheckPelletLaunch" type="CheckBox" parent="Panel/Margin/VBox/MinigameBox" unique_id=1247845370]
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 button_pressed = true
 text = "Pellet Leap Frenzy"
 
-[node name="HSeparator3" type="HSeparator" parent="Panel/Margin/VBox"]
+[node name="HSeparator3" type="HSeparator" parent="Panel/Margin/VBox" unique_id=351314827]
 layout_mode = 2
 
-[node name="ButtonRow" type="HBoxContainer" parent="Panel/Margin/VBox"]
+[node name="ButtonRow" type="HBoxContainer" parent="Panel/Margin/VBox" unique_id=1333791115]
 layout_mode = 2
 theme_override_constants/separation = 24
 alignment = 1
 
-[node name="SaveBtn" type="Button" parent="Panel/Margin/VBox/ButtonRow"]
+[node name="SaveBtn" type="Button" parent="Panel/Margin/VBox/ButtonRow" unique_id=1771948647]
 custom_minimum_size = Vector2(220, 55)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "💾 Save Changes"
 
-[node name="DiscardBtn" type="Button" parent="Panel/Margin/VBox/ButtonRow"]
+[node name="DiscardBtn" type="Button" parent="Panel/Margin/VBox/ButtonRow" unique_id=1608445264]
 custom_minimum_size = Vector2(220, 55)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22

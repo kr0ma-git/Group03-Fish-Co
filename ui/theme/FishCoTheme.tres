@@ -1,6 +1,6 @@
-[gd_resource type="Theme" load_steps=9 format=3 uid="uid://316nsy7uqpiy"]
+[gd_resource type="Theme" format=3 uid="uid://316nsy7uqpiy"]
 
-[ext_resource type="FontFile" path="res://assets/fonts/BubbleFont.ttf" id="1_bubble"]
+[ext_resource type="FontFile" uid="uid://c8kipbjycu3v5" path="res://assets/fonts/BubbleFont.ttf" id="1_bubble"]
 
 [sub_resource type="StyleBoxFlat" id="sb_button_pressed"]
 content_margin_left = 28.0

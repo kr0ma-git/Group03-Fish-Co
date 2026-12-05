@@ -4,7 +4,7 @@ signal credits_finished
 
 const BUBBLE_TEXTURE := preload("res://assets/generated/ui_bubble.png")
 
-@export var scroll_speed: float = 140.0
+@export var scroll_speed: float = 80.0
 @export var loop_interval: float = 4.0
 
 @onready var scroll_box: VBoxContainer = $ClipArea/ScrollBox
@@ -34,6 +34,7 @@ func start_credits() -> void:
 	modulate.a = 0.0
 	var fade_in := create_tween()
 	fade_in.tween_property(self, "modulate:a", 1.0, 0.3)
+
 
 	_loop_pause_timer = 0.0
 	if scroll_box:
