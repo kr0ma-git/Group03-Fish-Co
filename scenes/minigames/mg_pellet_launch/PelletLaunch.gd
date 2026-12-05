@@ -7,6 +7,7 @@ extends MinigameBase
 
 const PelletScript = preload("res://scenes/minigames/mg_pellet_launch/LaunchPellet.gd")
 const LaunchFishScript = preload("res://scenes/minigames/mg_pellet_launch/PelletLaunchFish.gd")
+const PET_STORE_BG := preload("res://assets/generated/adoption_ceremony_bg.png")
 
 const WATER_SURFACE_Y: float = 630.0
 const TANK_BOTTOM_Y: float = 1020.0
@@ -110,22 +111,25 @@ func _set_all_fish_physics(enabled: bool) -> void:
 			fish.set_physics_process(enabled)
 
 func _build_tanks_environment() -> void:
-	# Air / Sky backdrop above water line
-	var air_bg = ColorRect.new()
-	air_bg.position = Vector2(0, 0)
-	air_bg.size = Vector2(1920, WATER_SURFACE_Y)
-	air_bg.color = Color(0.04, 0.1, 0.22, 1.0)
-	air_bg.z_index = -10
-	add_child(air_bg)
+	# Pet store interior backdrop behind the aquariums and leaping area
+	var store_bg = TextureRect.new()
+	store_bg.texture = PET_STORE_BG
+	store_bg.position = Vector2.ZERO
+	store_bg.size = Vector2(1920, 1080)
+	store_bg.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	store_bg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+	store_bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	store_bg.z_index = -10
+	add_child(store_bg)
 
-	# Stars / gentle light rays in the air
-	for s in range(16):
-		var star = ColorRect.new()
-		star.size = Vector2(3, 3)
-		star.position = Vector2(randf_range(60, 1860), randf_range(50, WATER_SURFACE_Y - 40))
-		star.color = Color(0.8, 0.95, 1.0, randf_range(0.3, 0.8))
-		star.z_index = -9
-		add_child(star)
+	# Subtle tint so coins, fish, and HUD stay crisp against the shop interior
+	var tint_overlay = ColorRect.new()
+	tint_overlay.position = Vector2.ZERO
+	tint_overlay.size = Vector2(1920, 1080)
+	tint_overlay.color = Color(0.04, 0.1, 0.18, 0.30)
+	tint_overlay.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	tint_overlay.z_index = -9
+	add_child(tint_overlay)
 
 	if is_team_mode:
 		_build_tank_visual(Vector2(90, WATER_SURFACE_Y), Vector2(820, TANK_BOTTOM_Y - WATER_SURFACE_Y), "TEAM 1 TANK", Color(0.2, 0.85, 1.0))
