@@ -7,7 +7,7 @@ extends MinigameBase
 
 const PelletScript = preload("res://scenes/minigames/mg_pellet_launch/LaunchPellet.gd")
 const LaunchFishScript = preload("res://scenes/minigames/mg_pellet_launch/PelletLaunchFish.gd")
-const PET_STORE_BG := preload("res://assets/generated/adoption_ceremony_bg.png")
+const PET_STORE_BG := preload("res://assets/generated/pet_store_interior_bg.png")
 
 const WATER_SURFACE_Y: float = 630.0
 const TANK_BOTTOM_Y: float = 1020.0
